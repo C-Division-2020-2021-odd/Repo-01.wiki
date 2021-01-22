@@ -31,6 +31,10 @@
 |1|Detect the presence of hand when it's placed|
 |2|Dispenses the shampoo in limited amount |
 |3|Notifies the user when the shampoo level gets decreases upto 30%|
+|4|It can be wall mounted/kept in a particular space|
+|5|It is waterproof|
+|6|It is portable|
+|7|It is userfriendly|
 
 ## Components
 
